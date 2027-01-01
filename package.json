@@ -1,0 +1,27 @@
+{
+  "name": "motalla_talagard",
+  "version": "1.0.0",
+  "description": "A command-line bot for Motalla Golden Hunt",
+  "type": "module",
+  "main": "bot.mjs",
+  "scripts": {
+    "start": "node bot.mjs",
+    "check": "node --check bot.mjs && node --check config.mjs && node --check users.mjs",
+    "test": "node --test"
+  },
+  "keywords": [
+    "motalla",
+    "golden-hunt",
+    "talagard",
+    "bot",
+    "automation"
+  ],
+  "license": "MIT",
+  "dependencies": {
+    "chalk": "^5.3.0",
+    "cli-table3": "^0.6.4",
+    "playwright": "^1.57.0",
+    "proper-lockfile": "^4.1.2",
+    "yargs": "^17.7.2"
+  }
+}

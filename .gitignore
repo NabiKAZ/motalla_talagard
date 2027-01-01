@@ -1,0 +1,23 @@
+# Dependencies
+node_modules/
+
+# User credentials (never commit)
+users.mjs
+.env
+
+# Runtime data
+stats.json
+logs/
+logs-run/
+
+# Logs and archives
+*.log
+*.har
+
+# Editor / OS
+.vscode/
+.history/
+.DS_Store
+Thumbs.db
+docs/
+New Text Document.txt
